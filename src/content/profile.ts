@@ -171,8 +171,8 @@ export const education = [
     degree: "B.Sc. (Engr.) in Electrical & Electronic Engineering",
     dates: "Dec 2021 – Jul 2026",
     details: [
-      "CGPA 3.77, 2nd Merit Position",
-      "Dean's Award for Academic Excellence (4th Year, YGPA 4.962)",
+      "CGPA 3.77 / 4.00, 2nd Merit Position",
+      "Dean's Award for Academic Excellence (4th Year, YGPA 3.96 / 4.00)",
     ],
   },
   {
